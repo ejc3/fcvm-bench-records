@@ -1,0 +1,8 @@
+M-F0 OK
+X0-v4 OK
+M2-u0r OK
+M3-u0r OK
+X3-700p OK
+X3-850p OK
+X3-1000p OK
+X3-1000on OK

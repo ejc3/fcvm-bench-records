@@ -42,3 +42,10 @@ here that holds it and the fcvm commit that last held it in its tree.
 `bench/chromium/records.py verify` in fcvm, with `FCVM_BENCH_RECORDS` naming
 a checkout of this repository, reads every listed file from both places and
 checks it.
+
+## Start-rate campaign of 2026-12-14
+
+`bench/start-rate/results/start-rate-20261214`: the evidence behind fcvm's start-rate numbers, with
+the script that computes them again (`recompute.py`), the one that made this copy from the campaign's
+archive and replaced its machine identifiers (`redact.py`), and a `README.md` that maps each run to
+what cites it. fcvm lists each file in `bench/start-rate/results/records-start-rate-20261214.json`.

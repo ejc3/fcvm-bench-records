@@ -1,0 +1,13 @@
+2026-12-14T17:23:46Z driver start, kernel 7.3.8-fcvm-99bbfef2b690
+2026-12-14T17:23:46Z JOB start 00-evidence.sh
+2026-12-14T17:23:59Z JOB end 00-evidence.sh rc=0: EVIDENCE-OK boot <id>: kernel log 4069 lines, sampler 1 samples, hung_task_warnings -1 timeout 30, oom_dump_tasks 0, log_buf_len default
+2026-12-14T17:23:59Z JOB start 01-build.sh
+2026-12-14T17:30:13Z JOB end 01-build.sh rc=0: BUILD-OK M b3838b18543a64ad992cdce6dade0a1c68bbd5c1 dirty 0 fcvm aa18e242e4e776f7
+2026-12-14T17:30:13Z JOB start 10-bringup.sh
+2026-12-14T17:32:59Z JOB end 10-bringup.sh rc=0: BRINGUP-DONE: 2026-12-14T17:31:11Z OP 3arm record: [1030.6,140.4,301.8] rd=427MiB/78k avg=5.6KiB | ws 26038
+2026-12-14T17:32:59Z JOB start 67-xkey.sh
+2026-12-14T17:49:09Z JOB end 67-xkey.sh rc=0: job 67 done: OP-J67-DONE: 2 of 2 cells OK, 0 FAILED, unkeyed cmp identical, keyed decode rc 0, sustained c40r true key true
+2026-12-14T17:49:09Z JOB start 99-end.sh
+2026-12-14T17:49:09Z JOB end 99-end.sh rc=0: every job ended rc 0: the queue ends
+2026-12-14T17:49:09Z END found
+PLAN-DONE

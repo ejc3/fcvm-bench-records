@@ -1,0 +1,25 @@
+{
+  "rate": 500.0,
+  "shares": 2,
+  "share": 1,
+  "start_at": 1797240738.0,
+  "offer_s": 7200.0,
+  "lifetime_s": 1.0,
+  "jitter": 0.2,
+  "timeout_s": 30.0,
+  "launchers": 16,
+  "offered_mine": 1800000,
+  "taken": 11078,
+  "guard": "MemAvailable 22229 MiB under 24576 at 44.3 s",
+  "guard_s": 44.311850794,
+  "stop_file_s": null,
+  "hold": false,
+  "drain": {
+    "left": 0,
+    "teardown_s": 0.0
+  },
+  "driver": {
+    "cpu_s": 22.29,
+    "cpu_cores": 0.003
+  }
+}

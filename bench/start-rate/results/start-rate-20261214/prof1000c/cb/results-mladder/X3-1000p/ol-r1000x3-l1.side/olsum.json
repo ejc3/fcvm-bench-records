@@ -1,0 +1,72 @@
+{
+  "offered_per_s": 1000,
+  "window_s": 60.0,
+  "shares": 2,
+  "spawned_per_s": 100.8,
+  "healthy_per_s": 328.09999999999997,
+  "exited_per_s": 128.3,
+  "backlog": {
+    "first": 1.1,
+    "last": 9446.3,
+    "max": 10115,
+    "slope_per_s": 226.9
+  },
+  "starting": {
+    "first": 852.6,
+    "last": 0.0,
+    "max": 2573,
+    "slope_per_s": -40.78
+  },
+  "up": {
+    "first": 256.7,
+    "last": 0.0,
+    "max": 710,
+    "slope_per_s": -7.31
+  },
+  "stopping": {
+    "first": 774.4,
+    "last": 0.0,
+    "max": 1838,
+    "slope_per_s": -32.41
+  },
+  "spawn_lag_ms": {
+    "p50": 0.4,
+    "p99": 225.0,
+    "max": 544.5
+  },
+  "spawn_to_healthy_ms": {
+    "p50": 6915.2,
+    "p99": 10471.1
+  },
+  "stop_to_exit_ms": {
+    "p50": 5249.0,
+    "p99": 9656.0
+  },
+  "failures": {
+    "n": 0,
+    "first": []
+  },
+  "guard": [
+    [
+      "MemAvailable 102055 MiB under 102400 at 32.9 s",
+      "MemAvailable 97293 MiB under 102400 at 33.3 s"
+    ],
+    [
+      "MemAvailable 101529 MiB under 102400 at 32.9 s",
+      "MemAvailable 96452 MiB under 102400 at 33.0 s"
+    ],
+    [
+      "MemAvailable 101741 MiB under 102400 at 32.9 s",
+      "MemAvailable 100143 MiB under 102400 at 33.4 s"
+    ]
+  ],
+  "driver_cores_max": 0.077,
+  "mem_avail_mib_min": 94153,
+  "pool_empty_claims": {
+    "misses": 0,
+    "grants": 5889,
+    "leased_max": 2700,
+    "ready_min": 1300
+  },
+  "sustained": false
+}

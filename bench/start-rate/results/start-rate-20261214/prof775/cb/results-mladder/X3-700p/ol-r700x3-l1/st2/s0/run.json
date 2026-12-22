@@ -1,0 +1,23 @@
+{
+  "rate": 233.0,
+  "shares": 2,
+  "share": 0,
+  "start_at": 1797307169.0,
+  "offer_s": 75.0,
+  "lifetime_s": 1.0,
+  "jitter": 0.2,
+  "timeout_s": 30.0,
+  "launchers": 16,
+  "offered_mine": 8738,
+  "taken": 8738,
+  "guard": null,
+  "guard_s": null,
+  "drain": {
+    "left": 0,
+    "teardown_s": 0.0
+  },
+  "driver": {
+    "cpu_s": 36.16,
+    "cpu_cores": 0.344
+  }
+}

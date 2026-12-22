@@ -1,0 +1,2 @@
+{"event": "batch", "batch": 0, "n": 15000, "errors": 0, "batch_s": 5.93, "backlog": [15000], "label": "mass-delete-15000", "t_s": 5.93}
+{"event": "sync", "root": "/mnt/fcvm-btrfs/sbmd/s1/vm-disks", "sync_s": 3.07, "backlog": 0, "label": "mass-delete-15000", "t_s": 9.0}

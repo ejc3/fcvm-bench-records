@@ -1,0 +1,27 @@
+M-F0 OK
+M-c1 OK
+X0-w1 OK
+X0-w25 OK
+X0-a1 OK
+XD-b1 OK
+X0-a2 OK
+XT-c1 FAILED: OOM: /proc/vmstat oom_kill 0 -> 5 in the cell window (07:20:14Z, the OOM killer took fcvm and user@1000.service); re-marked from the kernel log and the system journal, the gate record of this cell predates the count
+X0-a3 FAILED: the cell did not run: 2026-12-14T07:51:32Z OP j35 SKIPPED X0-a3: not quiet
+X0-a5 OK
+M2-0r2 OK
+X2-s1 OK (re-marked 2026-12-14T08:36Z: the cell ran and every other check passed; both stores' ol40an failed only because olcell2s did not copy start-at into st1 and st2 (fixed, box/test_ol40an_inputs.sh); ol40an rerun on the cell's own data gave a SUMMARY for each store)
+M2-t0r OK
+M3-t0r OK
+X3-s1 OK
+M2-p0r OK
+X2-p1 OK
+X0-p5 FAILED: OOM: 1 kills in the cell window
+M2-q0r OK
+X2-p2 OK
+X0-c40 OK
+M2-r0r OK
+M3-r0r OK
+X3-s1r OK
+X3-p2 OK
+X3-850 OK
+X3-775 OK

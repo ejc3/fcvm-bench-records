@@ -1,0 +1,2 @@
+window 15 s, 10975 clones healthy in it (731.7/s), 15004 spawned; 226521 samples at 99 Hz, 202360 not idle = 136.3 cores sampled busy; hoststat: {'span_s': 14.9, 'busy_cores': 172.0, 'guest_share_of_busy': 0.191, 'system_share_of_busy': 0.599}
+CPU per start, all processes: 186.25 ms

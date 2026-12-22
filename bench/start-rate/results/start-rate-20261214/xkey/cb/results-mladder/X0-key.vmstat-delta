@@ -1,0 +1,1 @@
+pgsteal_direct=0 pgscan_kswapd=0 pgscan_direct=0 allocstall_dma=0 allocstall_dma32=0 allocstall_normal=0 allocstall_movable=0 allocstall_device=0 pgmajfault=72 oom_kill=0 compact_stall=0 | OOM-KILLS 0 DIRECT-RECLAIM-EVENTS 0

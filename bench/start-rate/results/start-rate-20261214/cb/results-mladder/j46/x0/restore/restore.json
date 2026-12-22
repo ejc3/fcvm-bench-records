@@ -1,0 +1,24 @@
+{
+ "snapshot": "j46-x0-s000",
+ "serve_ms": 201.4,
+ "serve_pid_is_child": true,
+ "first_run_ms": 220.6,
+ "first_serve_saw_exit": false,
+ "replay_run_ms": 264.7,
+ "replay_serve_saw_exit": false,
+ "first_restore_ms": 422.0,
+ "replay_lines": 0,
+ "replay_prefetched_pages": null,
+ "many": {
+  "n": 100,
+  "healthy": 100,
+  "spawn_to_healthy_ms": {
+   "n": 100,
+   "p50": 49.6,
+   "p99": 150.6,
+   "max": 150.6
+  },
+  "wall_s": 0.37,
+  "per_s": 270.2
+ }
+}

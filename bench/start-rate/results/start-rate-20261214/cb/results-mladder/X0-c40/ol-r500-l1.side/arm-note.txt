@@ -1,0 +1,4 @@
+arm X0: tree M 2a51db301 serve env: FCVM_UFFD_PREFETCH_MAX_MIB=40 env: FCVM_CONFIG_DIR=/mnt/fcvm-btrfs/work/M/cfg FCVM_DATA_DIR=/mnt/fcvm-btrfs/d5 
+kernel: 7.3.8-fcvm-99bbfef2b690
+store: /dev/nvme2n1 rw,relatime,ssd,discard=async,space_cache=v2,subvolid=5,subvol=/
+lifetime 1 s

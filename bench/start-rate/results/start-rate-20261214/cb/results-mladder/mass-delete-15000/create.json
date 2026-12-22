@@ -1,0 +1,62 @@
+{
+ "ioctl": "ctypes",
+ "mode": "create",
+ "method": "subvol",
+ "delete": {
+  "done_in_window": 0,
+  "per_s": 0.0,
+  "sched_to_done_ms": null,
+  "service_ms": null,
+  "parts_ms": {}
+ },
+ "kick": false,
+ "rate": 500.0,
+ "concurrency": null,
+ "stores": 1,
+ "buckets": 256,
+ "bucket_subvol": false,
+ "sources_per_store": 1,
+ "offer_s": 30.0,
+ "warm_s": 5.0,
+ "lifetime_s": null,
+ "errors": {},
+ "first_errors": [],
+ "alive_at_end": 15000,
+ "drain_s": 0.5,
+ "kicks": 0,
+ "commits": [
+  {
+   "commits": 2645,
+   "total_commit_ms": 26889,
+   "max_commit_ms": 949
+  }
+ ],
+ "create": {
+  "done_in_window": 12476,
+  "per_s": 499.0,
+  "sched_to_done_ms": {
+   "p50": 33.3,
+   "p99": 93.1,
+   "max": 121.9
+  },
+  "service_ms": {
+   "p50": 33.2,
+   "p99": 93.0
+  },
+  "parts_ms": {
+   "mkdir": {
+    "p50": 0.03,
+    "p99": 11.64
+   },
+   "snapshot": {
+    "p50": 27.25,
+    "p99": 70.02
+   },
+   "rename": {
+    "p50": 5.12,
+    "p99": 21.67
+   }
+  }
+ },
+ "sustained": true
+}

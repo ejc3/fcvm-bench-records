@@ -1,0 +1,18 @@
+Every run: one c9gd.metal-48xl spot instance (192 cores), 256 MiB guests.
+
+cb: instance c9gd.metal-48xl, spot; kernel 7.3.8-fcvm-99bbfef2b690; fcvm commit 2a51db301517dbe6a8888a0a353d735685e00342; fcvm binary sha256 021c1b72b3905bdd... (dirty files 0)
+  firecracker pin: repo = "ejc3/firecracker" branch = "fcvm/base-9b58cc99-topology-local" commit = "a44ebfbeb12b7624f4d8f1b307051db83913b8a7"
+xkey/cb: instance c9gd.metal-48xl, spot; kernel 7.3.8-fcvm-99bbfef2b690; fcvm commit b3838b18543a64ad992cdce6dade0a1c68bbd5c1; fcvm binary sha256 aa18e242e4e776f7... (dirty files 0)
+  firecracker pin: repo = "ejc3/firecracker" branch = "fcvm/base-9b58cc99-topology-local" commit = "a44ebfbeb12b7624f4d8f1b307051db83913b8a7"
+xkey/run1/cb: instance c9gd.metal-48xl, spot; kernel 7.3.8-fcvm-99bbfef2b690; fcvm commit 4e4f413533084e633ee43ba8b74214a0ed48d91e; fcvm binary sha256 770d91e1566bd5ca... (dirty files 0)
+  firecracker pin: repo = "ejc3/firecracker" branch = "fcvm/base-9b58cc99-topology-local" commit = "a44ebfbeb12b7624f4d8f1b307051db83913b8a7"
+xkey/run2/cb: instance c9gd.metal-48xl, spot; kernel 7.3.8-fcvm-99bbfef2b690; fcvm commit 4e4f413533084e633ee43ba8b74214a0ed48d91e; fcvm binary sha256 770d91e1566bd5ca... (dirty files 0)
+  firecracker pin: repo = "ejc3/firecracker" branch = "fcvm/base-9b58cc99-topology-local" commit = "a44ebfbeb12b7624f4d8f1b307051db83913b8a7"
+prof775/cb: instance c9gd.metal-48xl, spot; kernel 7.3.8-fcvm-99bbfef2b690; fcvm commit 58b3e186945969fcce160e7cb05ec4479a0cead1; fcvm binary sha256 7819fbdad01c3c9c... (dirty files 0)
+  firecracker pin: repo = "ejc3/firecracker" branch = "fcvm/base-9b58cc99-topology-local" commit = "a44ebfbeb12b7624f4d8f1b307051db83913b8a7"
+prof1000/cb: instance c9gd.metal-48xl, spot; kernel 7.3.8-fcvm-99bbfef2b690; fcvm commit 07c622e6d4138c580e7b37bc63890358cb4fae6c; fcvm binary sha256 6c95235498af29eb... (dirty files 0)
+  firecracker pin: repo = "ejc3/firecracker" branch = "fcvm/base-9b58cc99-topology-local" commit = "a44ebfbeb12b7624f4d8f1b307051db83913b8a7"
+prof1000c/cb: instance c9gd.metal-48xl, spot; kernel 7.3.8-fcvm-99bbfef2b690; fcvm commit 053711e6f4e65fea5d158b4455e15bfcd7bbe3c5; fcvm binary sha256 dd9ca77952664c45... (dirty files 0)
+  firecracker pin: repo = "ejc3/firecracker" branch = "fcvm/base-9b58cc99-topology-local" commit = "a44ebfbeb12b7624f4d8f1b307051db83913b8a7"
+prof1000d/cb: instance c9gd.metal-48xl, spot; kernel 7.3.8-fcvm-43c13c1cb444; fcvm commit 81dd55709f17281b75a29fd8cb8dd2cdcfc4955f; fcvm binary sha256 dd9ca77952664c45... (dirty files 0)
+  firecracker pin: repo = "ejc3/firecracker" branch = "fcvm/base-9b58cc99-topology-local" commit = "a44ebfbeb12b7624f4d8f1b307051db83913b8a7"

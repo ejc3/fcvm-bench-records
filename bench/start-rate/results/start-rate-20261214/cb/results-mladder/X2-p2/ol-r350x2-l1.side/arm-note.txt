@@ -1,0 +1,4 @@
+store 1 arm X0: tree M 2a51db301 serve env: none env: FCVM_CONFIG_DIR=/mnt/fcvm-btrfs/work/M/cfg FCVM_DATA_DIR=/mnt/fcvm-btrfs/d5 
+store: /dev/nvme2n1 rw,relatime,ssd,discard=async,space_cache=v2,subvolid=5,subvol=/
+store 2 arm M2: tree M 2a51db301 serve env: none env: FCVM_CONFIG_DIR=/mnt/fcvm-btrfs/work/M/cfg2 FCVM_DATA_DIR=/mnt/fcvm-btrfs2/d6 
+store: /dev/nvme0n1 rw,relatime,ssd,discard=async,space_cache=v2,subvolid=5,subvol=/

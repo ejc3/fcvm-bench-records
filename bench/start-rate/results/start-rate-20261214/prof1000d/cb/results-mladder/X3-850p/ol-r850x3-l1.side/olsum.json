@@ -1,0 +1,59 @@
+{
+  "offered_per_s": 850,
+  "window_s": 60.0,
+  "shares": 2,
+  "spawned_per_s": 284.0,
+  "healthy_per_s": 850.1,
+  "exited_per_s": 283.8,
+  "backlog": {
+    "first": 0.2,
+    "last": 0.2,
+    "max": 1,
+    "slope_per_s": 0.0
+  },
+  "starting": {
+    "first": 16.0,
+    "last": 18.0,
+    "max": 29,
+    "slope_per_s": 0.03
+  },
+  "up": {
+    "first": 285.2,
+    "last": 287.1,
+    "max": 301,
+    "slope_per_s": -0.01
+  },
+  "stopping": {
+    "first": 13.3,
+    "last": 15.5,
+    "max": 45,
+    "slope_per_s": 0.03
+  },
+  "spawn_lag_ms": {
+    "p50": 0.1,
+    "p99": 0.2,
+    "max": 13.3
+  },
+  "spawn_to_healthy_ms": {
+    "p50": 57.9,
+    "p99": 93.9
+  },
+  "stop_to_exit_ms": {
+    "p50": 50.7,
+    "p99": 86.3
+  },
+  "failures": {
+    "n": 0,
+    "first": []
+  },
+  "guard": null,
+  "driver_cores_max": 0.142,
+  "mem_avail_mib_min": 146833,
+  "pool_empty_claims": {
+    "misses": 0,
+    "grants": 16543,
+    "leased_max": 321,
+    "ready_min": 3679
+  },
+  "sustained": true
+}
