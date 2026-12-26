@@ -1,0 +1,104 @@
+{
+  "dir": "/mnt/fcvm-btrfs/clone-numbers/sr-c1",
+  "instance_type": "c8gd.metal-24xl",
+  "config": {
+    "count": 30,
+    "concurrency": 1,
+    "backend": "uffd",
+    "network": "rootless",
+    "cpu": 1,
+    "mem_mib": 256,
+    "image": "docker.io/library/nginx:alpine",
+    "snapshot": "sr-snap-rootless-1798261281",
+    "clone_timeout_s": 180.0,
+    "rust_log": "fcvm=info,health-monitor=info",
+    "launchers": 4,
+    "pidstat_interval": 2,
+    "hold_s": 0.0,
+    "rate_per_s": null
+  },
+  "launched": 30,
+  "healthy": 30,
+  "failed": 0,
+  "errors": [],
+  "span_s": 1.13,
+  "overall_rate_per_s": 26.5,
+  "best_1s_window": 27,
+  "best_5s_window_rate": 6.0,
+  "rate_with_alive": {
+    "alive_floor": 1000,
+    "min_window_s": 1.0,
+    "window_s": null,
+    "healthy_in_window": null,
+    "min_alive_in_window": null,
+    "rate_per_s": null,
+    "why": "at most 30 clones were alive at once, under 1000"
+  },
+  "pacing": null,
+  "spawn_to_healthy_ms": {
+    "p50": 36.4,
+    "p90": 39.8,
+    "p99": 49.6,
+    "max": 49.6
+  },
+  "popen_ms": {
+    "p50": 0.5,
+    "p99": 11.1
+  },
+  "healthy_per_second": [
+    26,
+    4
+  ],
+  "stages_ms": {
+    "pre-log": {
+      "p50": 2.9,
+      "p99": 13.5,
+      "n": 30
+    },
+    "state+listeners": {
+      "p50": 1.1,
+      "p99": 2.6,
+      "n": 30
+    },
+    "netns+pasta": {
+      "p50": 14.3,
+      "p99": 15.9,
+      "n": 30
+    },
+    "net->load": {
+      "p50": 0.0,
+      "p99": 0.0,
+      "n": 30
+    },
+    "snapshot-load": {
+      "p50": 2.2,
+      "p99": 13.4,
+      "n": 30
+    },
+    "resume->agent": {
+      "p50": 15.0,
+      "p99": 19.2,
+      "n": 30
+    },
+    "agent->healthy": {
+      "p50": 1.2,
+      "p99": 2.4,
+      "n": 30
+    }
+  },
+  "peak_load1": 0.49,
+  "peak_procs_running": 4,
+  "min_mem_avail_mib": 189122,
+  "verify": {
+    "log_healthy": 30,
+    "state_healthy": 30,
+    "ls_entries_for_run": 30,
+    "alive_at_end": 30
+  },
+  "teardown_s": 0.03,
+  "t0_wall": 1798261328.9952996,
+  "state_location": {
+    "dir": "/run/fcvm-1000/3de727c259ddfe1c/boot-12d66de8a48b427e",
+    "fs": "tmpfs"
+  }
+}

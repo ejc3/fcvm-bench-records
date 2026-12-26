@@ -1,0 +1,50 @@
+2817064 -rw-rw-r-- 1 ubuntu ubuntu 10737418240 Dec 26 04:21 /mnt/fcvm-btrfs/rootfs/layer2-1fff0257157e.raw
+
+/mnt/fcvm-btrfs/snapshots/mem-snap/disk:
+total 2721484
+2721484 -rw-rw-r-- 1 ubuntu ubuntu 12774780928 Dec 26 05:02 disk.raw
+full_copy_us 336849
+reflink_us 1739
+subvol_us 3581
+full_copy_us 330967
+reflink_us 1698
+subvol_us 3600
+full_copy_us 360435
+reflink_us 1777
+subvol_us 3654
+full_copy_us 354238
+reflink_us 1717
+subvol_us 3899
+full_copy_us 343738
+reflink_us 1705
+subvol_us 3708
+reflink_us 1716
+subvol_us 3349
+reflink_us 1708
+subvol_us 3569
+reflink_us 1678
+subvol_us 3994
+reflink_us 1753
+subvol_us 3831
+reflink_us 1678
+subvol_us 4161
+reflink_us 1630
+subvol_us 3996
+reflink_us 1687
+subvol_us 3641
+reflink_us 1728
+subvol_us 3815
+reflink_us 1666
+subvol_us 3686
+reflink_us 1682
+subvol_us 3564
+reflink_us 1643
+subvol_us 3644
+reflink_us 1689
+subvol_us 3520
+reflink_us 1633
+subvol_us 4132
+reflink_us 1777
+subvol_us 3991
+reflink_us 1643
+subvol_us 3823

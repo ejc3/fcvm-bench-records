@@ -1,0 +1,5 @@
+iperf3, one 2-second run each, 1 MiB blocks, receiver-side Gbit/s, copied from the test log's summary
+egress 1 stream: L1 63.8, L2 25.0
+egress 4 streams: L1 76.2, L2 26.0
+ingress 1 stream: L1 67.2, L2 24.7
+ingress 4 streams: L1 62.5, L2 15.0

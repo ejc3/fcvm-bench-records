@@ -1,0 +1,72 @@
+==> fcvm clone latency bench (label=cn, N=40)
+    binary : /mnt/fcvm-btrfs/src/fcvm/target/release/fcvm
+    version: 23959310f
+    output : /tmp/fcvm-clone-latency-cn
+    load   : 0.49 1.02 0.49
+==> booting baseline VM (docker.io/library/alpine:latest)
+    baseline healthy (pid 10759)
+==> creating snapshot clbench-cn-snap-1798261274
+==> serving snapshot
+    serve pid 11015
+==> timing 40 clone spawn->exec-ready cycles
+    clone 01: 41 ms
+    clone 02: 36 ms
+    clone 03: 34 ms
+    clone 04: 35 ms
+    clone 05: 33 ms
+    clone 06: 33 ms
+    clone 07: 33 ms
+    clone 08: 34 ms
+    clone 09: 33 ms
+    clone 10: 34 ms
+    clone 11: 34 ms
+    clone 12: 35 ms
+    clone 13: 36 ms
+    clone 14: 35 ms
+    clone 15: 31 ms
+    clone 16: 31 ms
+    clone 17: 36 ms
+    clone 18: 33 ms
+    clone 19: 34 ms
+    clone 20: 34 ms
+    clone 21: 34 ms
+    clone 22: 31 ms
+    clone 23: 34 ms
+    clone 24: 34 ms
+    clone 25: 32 ms
+    clone 26: 35 ms
+    clone 27: 32 ms
+    clone 28: 34 ms
+    clone 29: 32 ms
+    clone 30: 32 ms
+    clone 31: 35 ms
+    clone 32: 32 ms
+    clone 33: 33 ms
+    clone 34: 34 ms
+    clone 35: 33 ms
+    clone 36: 31 ms
+    clone 37: 29 ms
+    clone 38: 35 ms
+    clone 39: 30 ms
+    clone 40: 32 ms
+====================================================================
+clone spawn -> exec-ready   (n=40)   [fcvm-clone-latency-cn]
+====================================================================
+  p50    34.0 ms
+  min    29.0 ms
+  max    41.0 ms
+  p90    35.0 ms
+  mean   33.5 ms
+
+stage breakdown (median of per-clone deltas, ms)
+  stage                   p50      min      max
+  in-process             30.6     26.2     38.0
+  resolve-fc              0.7      0.7      2.2
+  listeners+state         0.5      0.4      0.5
+  netns+pasta            14.6     11.5     16.1
+  snapshot-load           2.6      2.4     10.2
+  resume->ready          11.6      9.8     15.5
+
+  pre-log (exec+init)    3.4 ms   (wall-clock p50 minus in-process p50)
+
+==> results in /tmp/fcvm-clone-latency-cn
