@@ -1,0 +1,111 @@
+{
+  "arms": [
+    {
+      "name": "8,huge,copy,tun",
+      "kind": "vm",
+      "engine": "shell",
+      "cpus": 8,
+      "pages": "huge",
+      "mode": "copy",
+      "stack": "tun",
+      "serve": 119169,
+      "base": "",
+      "tag": "bb-shell-8-huge-tun"
+    },
+    {
+      "name": "8,4k,copy,tun",
+      "kind": "vm",
+      "engine": "shell",
+      "cpus": 8,
+      "pages": "4k",
+      "mode": "copy",
+      "stack": "tun",
+      "serve": 119555,
+      "base": "",
+      "tag": "bb-shell-8-4k-tun"
+    },
+    {
+      "name": "8,4k,minor,tun",
+      "kind": "vm",
+      "engine": "shell",
+      "cpus": 8,
+      "pages": "4k",
+      "mode": "minor",
+      "stack": "tun",
+      "serve": 119633,
+      "base": "",
+      "tag": "bb-shell-8-4k-tun"
+    },
+    {
+      "name": "8,4k,held,tun",
+      "kind": "vm",
+      "engine": "shell",
+      "cpus": 8,
+      "pages": "4k",
+      "mode": "held",
+      "stack": "tun",
+      "serve": 119716,
+      "base": "/proc/119716/fd/12",
+      "tag": "bb-shell-8-4k-tun"
+    },
+    {
+      "name": "8,huge,copy,tun,blood",
+      "kind": "vm",
+      "engine": "blood",
+      "cpus": 8,
+      "pages": "huge",
+      "mode": "copy",
+      "stack": "tun",
+      "serve": 120413,
+      "base": "",
+      "tag": "bb-blood-8-huge-tun"
+    },
+    {
+      "name": "8,4k,minor,tun,blood",
+      "kind": "vm",
+      "engine": "blood",
+      "cpus": 8,
+      "pages": "4k",
+      "mode": "minor",
+      "stack": "tun",
+      "serve": 120775,
+      "base": "",
+      "tag": "bb-blood-8-4k-tun"
+    },
+    {
+      "name": "8,4k,held,tun,blood",
+      "kind": "vm",
+      "engine": "blood",
+      "cpus": 8,
+      "pages": "4k",
+      "mode": "held",
+      "stack": "tun",
+      "serve": 120856,
+      "base": "/proc/120856/fd/13",
+      "tag": "bb-blood-8-4k-tun"
+    }
+  ],
+  "ca": "/home/ubuntu/bb/ca.crt",
+  "fcvm": "/home/ubuntu/new/target/release/fcvm",
+  "blood": "/home/ubuntu/bb/blood-browser",
+  "repo": "/home/ubuntu/bb/repo",
+  "shell": "/home/ubuntu/bb/pwb/chromium_headless_shell-1260/chrome-headless-shell-linux-arm64/chrome-headless-shell",
+  "sites": [
+    "https://example.com/",
+    "https://news.ycombinator.com/",
+    "https://developers.cloudflare.com/",
+    "https://blog.cloudflare.com/",
+    "https://en.wikipedia.org/",
+    "https://developer.mozilla.org/en-US/",
+    "https://www.elmundo.es/",
+    "https://www.rtp.pt/noticias/",
+    "https://www.theguardian.com/international",
+    "https://todomvc.com/examples/javascript-es6/dist/",
+    "https://todomvc.com/examples/react/dist/index.html",
+    "https://todomvc.com/examples/vue/dist/",
+    "https://todomvc.com/examples/angular/dist/browser/",
+    "https://todomvc.com/examples/preact/dist/"
+  ],
+  "first_port": 21000,
+  "lab_port": 20999
+}
