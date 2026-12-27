@@ -1,0 +1,97 @@
+{
+  "arms": [
+    {
+      "name": "8,huge,copy,pasta",
+      "kind": "vm",
+      "engine": "shell",
+      "cpus": 8,
+      "pages": "huge",
+      "mode": "copy",
+      "stack": "pasta",
+      "serve": 21586
+    },
+    {
+      "name": "8,4k,copy,tun",
+      "kind": "vm",
+      "engine": "shell",
+      "cpus": 8,
+      "pages": "4k",
+      "mode": "copy",
+      "stack": "tun",
+      "serve": 22033
+    },
+    {
+      "name": "8,huge,minor,tun",
+      "kind": "vm",
+      "engine": "shell",
+      "cpus": 8,
+      "pages": "huge",
+      "mode": "minor",
+      "stack": "tun",
+      "serve": 22425
+    },
+    {
+      "name": "4,huge,copy,tun",
+      "kind": "vm",
+      "engine": "shell",
+      "cpus": 4,
+      "pages": "huge",
+      "mode": "copy",
+      "stack": "tun",
+      "serve": 22789
+    },
+    {
+      "name": "16,huge,copy,tun",
+      "kind": "vm",
+      "engine": "shell",
+      "cpus": 16,
+      "pages": "huge",
+      "mode": "copy",
+      "stack": "tun",
+      "serve": 23224
+    },
+    {
+      "name": "8,huge,copy,tun,chromium",
+      "kind": "vm",
+      "engine": "chromium",
+      "cpus": 8,
+      "pages": "huge",
+      "mode": "copy",
+      "stack": "tun",
+      "serve": 24028
+    },
+    {
+      "name": "8,huge,copy,tun",
+      "kind": "vm",
+      "engine": "shell",
+      "cpus": 8,
+      "pages": "huge",
+      "mode": "copy",
+      "stack": "tun",
+      "serve": 24106
+    }
+  ],
+  "ca": "/mnt/fcvm-btrfs/bb/ca.crt",
+  "fcvm": "/mnt/fcvm-btrfs/fcvm/target/release/fcvm",
+  "blood": "/mnt/fcvm-btrfs/bb/blood-browser",
+  "repo": "/mnt/fcvm-btrfs/bb/repo",
+  "shell": "/mnt/fcvm-btrfs/bb/pwb/chromium_headless_shell-1260/chrome-headless-shell-linux-arm64/chrome-headless-shell",
+  "sites": [
+    "https://example.com/",
+    "https://news.ycombinator.com/",
+    "https://developers.cloudflare.com/",
+    "https://blog.cloudflare.com/",
+    "https://en.wikipedia.org/",
+    "https://developer.mozilla.org/en-US/",
+    "https://www.elmundo.es/",
+    "https://www.rtp.pt/noticias/",
+    "https://www.theguardian.com/international",
+    "https://todomvc.com/examples/javascript-es6/dist/",
+    "https://todomvc.com/examples/react/dist/index.html",
+    "https://todomvc.com/examples/vue/dist/",
+    "https://todomvc.com/examples/angular/dist/browser/",
+    "https://todomvc.com/examples/preact/dist/"
+  ],
+  "first_port": 21000,
+  "lab_port": 20999
+}
