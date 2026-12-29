@@ -1,0 +1,5 @@
+{"kind":"fcvm","suite":"density","n":100,"used_mib":2847.3,"per_vm_mib":28.5,"snap":1}
+{"kind":"fcvm","suite":"density","n":100,"used_mib":2868.2,"per_vm_mib":28.7,"snap":2}
+{"kind":"fcvm","suite":"density","n":100,"used_mib":2781.9,"per_vm_mib":27.8,"snap":3}
+{"kind":"fcvm","suite":"density","n":100,"used_mib":2977.1,"per_vm_mib":29.8,"snap":4}
+{"kind":"fcvm","suite":"density","n":100,"used_mib":3077.1,"per_vm_mib":30.8,"snap":5}

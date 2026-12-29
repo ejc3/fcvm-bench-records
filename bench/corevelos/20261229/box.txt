@@ -1,0 +1,7 @@
+7.3.8-fcvm-4e14659a1673
+96
+Model name:                              Intel(R) Xeon(R) Platinum 8259CL CPU @ 2.50GHz
+NUMA node(s):                            2
+NUMA node0 CPU(s):                       0-23,48-71
+NUMA node1 CPU(s):                       24-47,72-95
+ 01:41:50 up  2:12,  1 user,  load average: 6.42, 10.26, 7.63
