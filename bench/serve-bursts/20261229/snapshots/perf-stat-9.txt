@@ -1,0 +1,13 @@
+
+
+ Performance counter stats for 'system wide':
+
+           5351244      kvm:kvm_exit                                                          
+           4593154      kvm:kvm_page_fault                                                    
+            766689      page-faults                                                           
+            587065      context-switches                                                      
+      178243548373      instructions                                                          
+      323146801920      cycles                                                                
+
+      11.013095217 seconds time elapsed
+
