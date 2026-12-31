@@ -1,0 +1,18 @@
+Random seed: 0x12a17321
+
+==== Test Assertion Failure ====
+  x86/pv_kick_async_pf_test.c:92: !sem_timedwait(sem, &deadline)
+  pid=65770 tid=65770 errno=110 - Connection timed out
+     1	0x0000000000403d51: wait_for_waiter at pv_kick_async_pf_test.c:92 (discriminator 1)
+     2	0x0000000000403896: main at pv_kick_async_pf_test.c:126
+     3	0x00007bba6222a1c9: ?? ??:0
+     4	0x00007bba6222a28a: ?? ??:0
+     5	0x0000000000403a04: _start at ??:?
+
+==== Test Assertion Failure ====
+  lib/userfaultfd_util.c:55: r == 1
+  pid=65770 tid=65771 errno=4 - Interrupted system call
+  HLT 2 still blocks after 30 s: the kick was lost
+     1	0x0000000000410ccd: ?? ??:0
+     2	0x00007bba6229c8a3: ?? ??:0
+     3	0x00007bba62329b0b: ?? ??:0

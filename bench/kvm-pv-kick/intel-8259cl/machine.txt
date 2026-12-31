@@ -1,0 +1,10 @@
+7.4.0-rc5-bench
+96
+Model name:                              Intel(R) Xeon(R) Platinum 8259CL CPU @ 2.50GHz
+NUMA node(s):                            2
+NUMA node0 CPU(s):                       0-23,48-71
+NUMA node1 CPU(s):                       24-47,72-95
+               total        used        free      shared  buff/cache   available
+Mem:             377           3         375           0           0         374
+Swap:              0           0           0
+ 19:04:26 up 0 min,  1 user,  load average: 0.39, 0.10, 0.03

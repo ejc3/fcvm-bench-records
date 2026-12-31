@@ -1,0 +1,2 @@
+nofix: 9 rounds, 900 guests, 897 started, 26 hung, 66 with a soft lockup, mean load 105
+fix: 9 rounds, 900 guests, 900 started, 0 hung, 0 with a soft lockup, mean load 126

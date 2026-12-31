@@ -1,0 +1,8 @@
+mmu_stress_test exit=0 34s
+pre_fault_memory_test exit=0 0s
+rseq_test exit=0 10s
+set_memory_region_test exit=0 17s
+steal_time exit=0 0s
+system_counter_offset_test exit=0 0s
+vm_types_test exit=0 0s
+x86/aperfmperf_test exit=0 0s
