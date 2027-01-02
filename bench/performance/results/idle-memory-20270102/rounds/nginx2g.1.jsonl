@@ -1,0 +1,2 @@
+{"case": "nginx2g", "mib": 2048, "n": 4, "host": 59.29, "all": 73.15, "procs": {"fcvm": [1.0, 3.02], "fcvm-netns": [1.0, 1.46], "python3": [0.0, 1.11], "firecracker-def": [1.0, 15.36]}}
+{"case": "nginx2g", "mib": 2048, "n": 100, "host": 24.78, "all": 25.47, "procs": {"fcvm": [1.0, 2.91], "fcvm-netns": [1.0, 1.46], "python3": [0.0, 0.05], "firecracker-def": [1.0, 15.33]}}

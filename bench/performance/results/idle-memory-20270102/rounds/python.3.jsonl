@@ -1,0 +1,2 @@
+{"case": "python", "mib": 512, "n": 4, "host": 47.92, "all": 60.64, "procs": {"fcvm": [1.0, 3.07], "fcvm-netns": [1.0, 1.46], "python3": [0.0, 1.12], "firecracker-def": [1.0, 17.32]}}
+{"case": "python", "mib": 512, "n": 100, "host": 26.2, "all": 26.84, "procs": {"fcvm": [1.0, 2.9], "fcvm-netns": [1.0, 1.46], "python3": [0.0, 0.05], "firecracker-def": [1.0, 17.39]}}

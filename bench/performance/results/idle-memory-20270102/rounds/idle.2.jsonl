@@ -1,0 +1,2 @@
+{"case": "idle", "mib": 512, "n": 4, "host": 46.33, "all": 57.98, "procs": {"fcvm": [1.0, 2.97], "fcvm-netns": [1.0, 1.46], "python3": [0.0, 1.11], "firecracker-def": [1.0, 13.91]}}
+{"case": "idle", "mib": 512, "n": 100, "host": 21.28, "all": 21.76, "procs": {"fcvm": [1.0, 2.88], "fcvm-netns": [1.0, 1.46], "python3": [0.0, 0.05], "firecracker-def": [1.0, 13.9]}}
